@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="Natural Uranium" depletable="true">
+    <density value="19.1" units="g/cm3"/>
+    <nuclide name="C12" ao="0.00049647840088"/>
+    <nuclide name="C13" ao="5.5615991200000004e-06"/>
+    <nuclide name="U234" ao="2.5892e-06"/>
+    <nuclide name="U235" ao="0.00033895"/>
+    <nuclide name="U238" ao="0.046734"/>
+  </material>
+  <material id="2" name="Magnox Cladding">
+    <density value="1.65" units="g/cm3"/>
+    <nuclide name="Mg24" ao="0.7815"/>
+    <nuclide name="Mg25" ao="0.0985"/>
+    <nuclide name="Mg26" ao="0.10835"/>
+    <nuclide name="Be9" ao="0.05"/>
+  </material>
+  <material id="3" name="Water">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="H1" ao="0.666667"/>
+    <nuclide name="O16" ao="0.332666334"/>
+    <nuclide name="O17" ao="0.000126667"/>
+    <nuclide name="O18" ao="0.000683333"/>
+    <sab name="c_H_in_H2O"/>
+  </material>
+</materials>

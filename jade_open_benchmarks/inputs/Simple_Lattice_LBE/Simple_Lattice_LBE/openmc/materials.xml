@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="Natural Uranium" depletable="true">
+    <density value="19.1" units="g/cm3"/>
+    <nuclide name="C12" ao="0.00049647840088"/>
+    <nuclide name="C13" ao="5.5615991200000004e-06"/>
+    <nuclide name="U234" ao="2.5892e-06"/>
+    <nuclide name="U235" ao="0.00033895"/>
+    <nuclide name="U238" ao="0.046734"/>
+  </material>
+  <material id="4" name="CWM316 Cladding">
+    <density value="8.0" units="g/cm3"/>
+    <nuclide name="C12" wo="0.07"/>
+    <nuclide name="Mn55" wo="2.0"/>
+    <nuclide name="Si28" wo="0.918735173"/>
+    <nuclide name="Si29" wo="0.0483175029"/>
+    <nuclide name="Si30" wo="0.0329473242"/>
+    <nuclide name="P31" wo="0.05"/>
+    <nuclide name="S32" wo="0.0189537222"/>
+    <nuclide name="S33" wo="0.000153976388"/>
+    <nuclide name="S34" wo="0.00088903048"/>
+    <nuclide name="S36" wo="3.27097062e-06"/>
+    <nuclide name="Cr50" wo="0.772132009"/>
+    <nuclide name="Cr52" wo="15.484382"/>
+    <nuclide name="Cr53" wo="1.78961357"/>
+    <nuclide name="Cr54" wo="0.453872381"/>
+    <nuclide name="Mo92" wo="0.350797285"/>
+    <nuclide name="Mo94" wo="0.22478296"/>
+    <nuclide name="Mo95" wo="0.39251161"/>
+    <nuclide name="Mo96" wo="0.416633409"/>
+    <nuclide name="Mo97" wo="0.241939888"/>
+    <nuclide name="Mo98" wo="0.619684309"/>
+    <nuclide name="Mo100" wo="0.253650541"/>
+    <nuclide name="Ni58" wo="8.73570169"/>
+    <nuclide name="Ni60" wo="3.48087518"/>
+    <nuclide name="Ni61" wo="0.153836681"/>
+    <nuclide name="Ni62" wo="0.498526899"/>
+    <nuclide name="Ni64" wo="0.131059554"/>
+    <nuclide name="Fe54" wo="3.5487979"/>
+    <nuclide name="Fe56" wo="57.769301"/>
+    <nuclide name="Fe57" wo="1.35800771"/>
+    <nuclide name="Fe58" wo="0.1838934"/>
+  </material>
+  <material id="5" name="Lead-Bismuth Eutectic">
+    <density value="10.44" units="g/cm3"/>
+    <nuclide name="Pb204" ao="0.00623"/>
+    <nuclide name="Pb206" ao="0.107245"/>
+    <nuclide name="Pb207" ao="0.098345"/>
+    <nuclide name="Pb208" ao="0.23318"/>
+    <nuclide name="Bi209" ao="0.555"/>
+  </material>
+</materials>
